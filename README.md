@@ -60,3 +60,14 @@ python student_management_system.py
 **Abhishek Dubey**
 
 GitHub: [abhidubeyaj-max](https://github.com/abhidubeyaj-max)
+
+## 📸 Application Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main_menu.png)
+
+### Student Report Card
+![Report Card](screenshots/report-card.png)
+
+### Class Statistics
+![Class Statistics](screenshots/students-statistics.png)
